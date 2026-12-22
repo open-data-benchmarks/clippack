@@ -1,0 +1,39 @@
+{
+  "name": "clippack",
+  "version": "0.1.0",
+  "description": "Zero-dependency Opus 5.6 / Sonnet 5.6 1M-context packer for YouTube, TikTok, Bilibili & Douyin transcripts and comments (CLI & MCP).",
+  "mcpName": "io.github.open-data-benchmarks/clippack",
+  "type": "module",
+  "license": "MIT",
+  "author": "Open Data Benchmarks",
+  "bin": {
+    "clippack": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "clippack/",
+    "skills/",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "test": "node --test tests/cli.test.mjs"
+  },
+  "keywords": [
+    "opus-5-6",
+    "1m-context",
+    "transcript",
+    "bilibili",
+    "youtube",
+    "mcp",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/open-data-benchmarks/clippack.git"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
