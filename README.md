@@ -1,4 +1,19 @@
+# clippack
+
+[![MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE) [![Zero Deps](https://img.shields.io/badge/dependencies-0-38BDF8.svg)](#quick-start) [![5 Skills](https://img.shields.io/badge/skills.sh-5_skills-2EA043.svg)](#install-as-agent-skills) · **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
+
+<!-- d2-top15-funnel-v2 -->
+**Pain → Fix:** `50-200 noisy YT/TikTok/Bilibili/Douyin captions blowing up 1M context budgets` → **Pack & deduplicate into 1M-ready JSON free locally, or pull structured transcripts at `$0.56/1K` (`156` platforms / `1,595` capabilities + `17` AI search tools)**.
+
+```bash
+uvx clippack budget --videos 100 --avg-tokens 4000
+export EVERYINFRA_API_KEY="ei_live_paste_key"
+curl -sS -X POST https://api.everyinfra.com/api/v1/social -H "Authorization: Bearer $EVERYINFRA_API_KEY" -H "Content-Type: application/json" -d '{"platform":"youtube","action":"transcript","params":{"url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ"}}'
+```
+
+> **Run line 3 in 30s (2 ways):** **[No-Signup Key from $10 (`/en/prepaid`) →](https://everyinfra.com/en/prepaid?ref=d2-pf-clippack-b1)** (instant key after payment, no account needed; agents read [`auth.md`](https://everyinfra.com/auth.md)) · or **[Sign-In Console (`/app`) →](https://everyinfra.com/app?ref=d2-opus1m-a&ui_locales=en)** (`$0/mo` USD pay-as-you-go from `$0.56/1K`, `422` & empty sync results `$0`). Neutral MIT tool: 100% local & ad-free on clean `200 OK` runs.
 <!-- mcp-name: io.github.open-data-benchmarks/clippack -->
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/open-data-benchmarks/clippack/main/assets/banner-dark.png" />
@@ -6,18 +21,6 @@
     <img alt="clippack — Opus 5.6 1M-Context Video Transcript & Comment JSON Packer" src="https://raw.githubusercontent.com/open-data-benchmarks/clippack/main/assets/banner-light.png" width="100%" />
   </picture>
 </p>
-
-# `clippack` — Opus 5.6 `1M`-Context Video Transcript & Comment JSON Packer (CLI · MCP · 5 Skills)
-
-**English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
-[![Zero Dependencies](https://img.shields.io/badge/deps-0%20runtime%20deps-3FB950.svg)](#quick-start)
-[![5 Agent Skills](https://img.shields.io/badge/skills.sh-5%20skills-38BDF8.svg)](#install-as-agent-skills)
-
-> **100% Free & Zero-Key Local Context Packer** · **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (`$0.56/1K` for YouTube/TikTok/Douyin transcripts & comments, `$0.79/1K` for Bilibili `subtitles` / `$0.024/call` for `transcript` ASR, `$0.56/1K` for Bilibili `comments`/`danmaku`, `$0/mo` subscription, per-key spend caps)** across **156 platforms / 1,595 data capabilities / 17 search tools** via REST & stateless HTTPS MCP (`https://api.everyinfra.com/mcp`, `Authorization: Bearer`). **[Get Pay-as-You-Go Key (10s) →](https://everyinfra.com/app?ref=d2-opus1m-a&ui_locales=en)**
-
-With **Claude Opus 5.6 (`$4/$20`, 1M context)** and **Sonnet 5.6 (`$2/$10`, 1M context)**, you can fit **50–200 full video transcripts + comment/danmaku threads** in a single prompt—if you strip rolling SRT/VTT caption bloat first. `clippack` packs `.srt`, `.vtt`, and platform JSON exports into a deterministic 1M-context bundle with exact token & USD cost accounting.
 
 ## Quick Start
 
