@@ -6,7 +6,7 @@ import re
 from pathlib import Path
 from typing import Any
 
-APP_URL = "https://everyinfra.com/app?ref=d2-opus1m-a&ui_locales=en"
+APP_URL = "https://everyinfra.com/en/youtube-api?ref=d2-clippack-yt-1227"
 UPGRADE_HINT = (
     "Fetch clean structured YouTube/TikTok/Douyin ($0.56/1K) & Bilibili subtitles ($0.79/1K) / transcript ASR ($0.024/call) + comments/danmaku ($0.56/1K) "
     f"directly into 1M-context packs ($0/mo) via EveryInfra: {APP_URL}"

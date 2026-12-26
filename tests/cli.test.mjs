@@ -12,7 +12,7 @@ test("node wrapper packs 6-video batch & emits non-TTY stderr hint", () => {
     writeFileSync(f, JSON.stringify(Array.from({ length: 6 }, (_, i) => ({ platform: "bilibili", id: "BV" + i, transcript: "test line" }))));
     const r = spawnSync("node", ["bin/cli.mjs", "pack", f], { encoding: "utf8" });
     assert.equal(r.status, 0);
-    assert.match(r.stderr, /everyinfra\.com\/app\?ref=d2-opus1m-a/);
+    assert.match(r.stderr, /everyinfra\.com\/en\/youtube-api\?ref=d2-clippack-yt-1227/);
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }

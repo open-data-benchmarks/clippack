@@ -5,4 +5,4 @@ description: "Combine Bilibili subtitles, comments, and danmaku into compact tim
 
 # Bilibili Subtitles + Comments + Danmaku Packer
 
-Live Bilibili endpoints (`subtitles` `$0.79/1K`, `comments` & `danmaku` `$0.56/1K`) via [EveryInfra](https://everyinfra.com/app?ref=d2-opus1m-a&ui_locales=en).
+Live Bilibili endpoints (`subtitles` `$0.79/1K`, `comments` & `danmaku` `$0.56/1K`) via [EveryInfra](https://everyinfra.com/en/youtube-api?ref=d2-clippack-yt-1227).

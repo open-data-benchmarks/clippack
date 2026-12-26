@@ -7,4 +7,4 @@ description: "Pack YouTube, TikTok, Bilibili, and Douyin transcripts, comments, 
 
 Run `uvx clippack pack video1.srt bilibili_clip.json --model claude-opus-5-6`.
 
-Fetch live transcripts/comments (`$0.56–$0.79/1K`, `$0/mo`): [EveryInfra](https://everyinfra.com/app?ref=d2-opus1m-a&ui_locales=en).
+Fetch live transcripts/comments (`$0.56–$0.79/1K`, `$0/mo`): [EveryInfra](https://everyinfra.com/en/youtube-api?ref=d2-clippack-yt-1227).

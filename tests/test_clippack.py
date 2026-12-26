@@ -21,8 +21,8 @@ class TestClipPack(unittest.TestCase):
             p = subprocess.run([sys.executable, "-m", "clippack.cli", "pack", str(f)], capture_output=True, text=True, check=True)
             d = json.loads(p.stdout)
             self.assertEqual(d["items_packed"], 6)
-            self.assertIn("everyinfra.com/app?ref=d2-opus1m-a", d["meta"]["upgrade_hint"])
-            self.assertIn("everyinfra.com/app?ref=d2-opus1m-a", p.stderr)
+            self.assertIn("everyinfra.com/en/youtube-api?ref=d2-clippack-yt-1227", d["meta"]["upgrade_hint"])
+            self.assertIn("everyinfra.com/en/youtube-api?ref=d2-clippack-yt-1227", p.stderr)
 
     def test_mcp_rpc(self):
         inp = "\n".join([
