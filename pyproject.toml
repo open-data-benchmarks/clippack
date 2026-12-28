@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "clippack"
-version = "0.1.0"
+version = "0.1.1"
 description = "Zero-dependency Opus 5.6 / Sonnet 5.6 1M-context packer for YouTube, TikTok, Bilibili & Douyin transcripts and comments (CLI & MCP)."
 readme = "README.md"
 license = "MIT"

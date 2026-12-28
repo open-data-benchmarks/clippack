@@ -1,6 +1,6 @@
 {
   "name": "clippack",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Zero-dep Opus 5.6 1M-context video transcript & comment JSON packer CLI, MCP & 5 Skills.",
   "contextFileName": "skills/clippack/SKILL.md",
   "mcpServers": {
